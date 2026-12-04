@@ -1,4 +1,4 @@
-"""Count how many times each character appears in a string, using a dictionary.
+"""Character counts for a string, kept in a dictionary.
 
 Two versions: my first attempt, and the improved version that ignores
 capital letters and spaces.
